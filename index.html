@@ -1,0 +1,2871 @@
+<!doctype html>
+<html lang="en" class="dark">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Want Peace of Mind?</title>
+
+		<script src="https://cdn.tailwindcss.com"></script>
+		<script>
+			tailwind.config = {
+				darkMode: "class",
+				theme: {
+					extend: {
+						fontFamily: {
+							sans: ["Nunito", "ui-sans-serif", "system-ui", "sans-serif"],
+						},
+					},
+				},
+			};
+		</script>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap"
+			rel="stylesheet"
+		/>
+
+		<style>
+			html {
+				-webkit-tap-highlight-color: transparent;
+			}
+			body {
+				font-family: "Nunito", ui-sans-serif, system-ui, sans-serif;
+			}
+
+			/* ==========================================================
+     25-CARD PALETTE — 19-25 now BRIGHT & VIVID
+     ========================================================== */
+			:root {
+				/* 1-9 */
+				--c1: #fb923c;
+				--c1a: #fdba74;
+				--c1b: #fb923c;
+				--c1c: #f472b6;
+				--c1s: rgba(251, 146, 60, 0.75);
+				--c2: #22c55e;
+				--c2a: #4ade80;
+				--c2b: #34d399;
+				--c2c: #38bdf8;
+				--c2s: rgba(34, 197, 94, 0.7);
+				--c3: #6d28d9;
+				--c3a: #7c3aed;
+				--c3b: #a855f7;
+				--c3c: #d946ef;
+				--c3s: rgba(109, 40, 217, 0.8);
+				--c4: #ec4899;
+				--c4a: #f472b6;
+				--c4b: #ec4899;
+				--c4c: #c084fc;
+				--c4s: rgba(236, 72, 153, 0.75);
+				--c5: #0ea5e9;
+				--c5a: #38bdf8;
+				--c5b: #22d3ee;
+				--c5c: #818cf8;
+				--c5s: rgba(14, 165, 233, 0.7);
+				--c6: #f59e0b;
+				--c6a: #fbbf24;
+				--c6b: #f59e0b;
+				--c6c: #fb923c;
+				--c6s: rgba(245, 158, 11, 0.75);
+				--c7: #d946ef;
+				--c7a: #e879f9;
+				--c7b: #c084fc;
+				--c7c: #818cf8;
+				--c7s: rgba(217, 70, 239, 0.75);
+				--c8: #14b8a6;
+				--c8a: #2dd4bf;
+				--c8b: #22d3ee;
+				--c8c: #38bdf8;
+				--c8s: rgba(20, 184, 166, 0.7);
+				--c9: #4f46e5;
+				--c9a: #6366f1;
+				--c9b: #8b5cf6;
+				--c9c: #d946ef;
+				--c9s: rgba(79, 70, 229, 0.8);
+				/* 10-18 */
+				--c10: #f43f5e;
+				--c10a: #fb7185;
+				--c10b: #f43f5e;
+				--c10c: #fb923c;
+				--c10s: rgba(244, 63, 94, 0.75);
+				--c11: #84cc16;
+				--c11a: #a3e635;
+				--c11b: #84cc16;
+				--c11c: #22c55e;
+				--c11s: rgba(132, 204, 22, 0.7);
+				--c12: #06b6d4;
+				--c12a: #22d3ee;
+				--c12b: #06b6d4;
+				--c12c: #3b82f6;
+				--c12s: rgba(6, 182, 212, 0.7);
+				--c13: #9333ea;
+				--c13a: #a855f7;
+				--c13b: #9333ea;
+				--c13c: #d946ef;
+				--c13s: rgba(147, 51, 234, 0.8);
+				--c14: #2563eb;
+				--c14a: #3b82f6;
+				--c14b: #2563eb;
+				--c14c: #06b6d4;
+				--c14s: rgba(37, 99, 235, 0.8);
+				--c15: #059669;
+				--c15a: #10b981;
+				--c15b: #059669;
+				--c15c: #14b8a6;
+				--c15s: rgba(5, 150, 105, 0.75);
+				--c16: #dc2626;
+				--c16a: #ef4444;
+				--c16b: #dc2626;
+				--c16c: #f97316;
+				--c16s: rgba(220, 38, 38, 0.8);
+				--c17: #eab308;
+				--c17a: #facc15;
+				--c17b: #eab308;
+				--c17c: #f59e0b;
+				--c17s: rgba(234, 179, 8, 0.75);
+				--c18: #db2777;
+				--c18a: #ec4899;
+				--c18b: #db2777;
+				--c18c: #a855f7;
+				--c18s: rgba(219, 39, 119, 0.75);
+
+				/* ---- 19-25 — BRIGHT & VIVID ---- */
+				/* 19 · Vivid Tangerine — bright orange-pink */
+				--c19: #ff6b35;
+				--c19a: #ff8c5a;
+				--c19b: #ff6b35;
+				--c19c: #ff4d8f;
+				--c19s: rgba(255, 107, 53, 0.8);
+				/* 20 · Hot Pink — electric magenta-pink */
+				--c20: #ff4d8f;
+				--c20a: #ff7eb3;
+				--c20b: #ff4d8f;
+				--c20c: #c084fc;
+				--c20s: rgba(255, 77, 143, 0.8);
+				/* 21 · Vivid Rose Red — bold & punchy */
+				--c21: #e11d48;
+				--c21a: #f43f5e;
+				--c21b: #e11d48;
+				--c21c: #a21caf;
+				--c21s: rgba(225, 29, 72, 0.85);
+				/* 22 · Bright Emerald — fresh vivid green */
+				--c22: #10b981;
+				--c22a: #34d399;
+				--c22b: #10b981;
+				--c22c: #0ea5e9;
+				--c22s: rgba(16, 185, 129, 0.8);
+				/* 23 · Bright Violet — clear electric purple */
+				--c23: #8b5cf6;
+				--c23a: #a78bfa;
+				--c23b: #8b5cf6;
+				--c23c: #ec4899;
+				--c23s: rgba(139, 92, 246, 0.85);
+				/* 24 · Bright Golden — vivid sunny yellow */
+				--c24: #fbbf24;
+				--c24a: #fcd34d;
+				--c24b: #fbbf24;
+				--c24c: #f59e0b;
+				--c24s: rgba(251, 191, 36, 0.85);
+				/* 25 · Vivid Ocean Blue — strong saturated blue */
+				--c25: #0284c7;
+				--c25a: #38bdf8;
+				--c25b: #0284c7;
+				--c25c: #6366f1;
+				--c25s: rgba(2, 132, 199, 0.85);
+				/* 26 · Bright Crimson */
+				--c26: #ff3355;
+				--c26a: #ff5c7a;
+				--c26b: #ff3355;
+				--c26c: #c026d3;
+				--c26s: rgba(255, 51, 85, 0.85);
+				/* 27 · Bright Turquoise */
+				--c27: #00d9c0;
+				--c27a: #5eead4;
+				--c27b: #00d9c0;
+				--c27c: #0ea5e9;
+				--c27s: rgba(0, 217, 192, 0.85);
+				/* 28 · Electric Blue */
+				--c28: #0099ff;
+				--c28a: #38bdf8;
+				--c28b: #0099ff;
+				--c28c: #7c3aed;
+				--c28s: rgba(0, 153, 255, 0.85);
+				/* 29 · Electric Magenta */
+				--c29: #ff0080;
+				--c29a: #ff4d9d;
+				--c29b: #ff0080;
+				--c29c: #b300ff;
+				--c29s: rgba(255, 0, 128, 0.85);
+				/* 30 · Electric Orange */
+				--c30: #ff7b00;
+				--c30a: #ffa033;
+				--c30b: #ff7b00;
+				--c30c: #ff0099;
+				--c30s: rgba(255, 123, 0, 0.85);
+				/* 31 · Electric Spring Green */
+				--c31: #00d68f;
+				--c31a: #33e5a8;
+				--c31b: #00d68f;
+				--c31c: #00b4ff;
+				--c31s: rgba(0, 214, 143, 0.85);
+				/* 32 · Electric Sky Blue */
+				--c32: #00b4ff;
+				--c32a: #33c4ff;
+				--c32b: #00b4ff;
+				--c32c: #7b3ff2;
+				--c32s: rgba(0, 180, 255, 0.85);
+				/* 33 · Electric Lime */
+				--c33: #a8e000;
+				--c33a: #bced2e;
+				--c33b: #a8e000;
+				--c33c: #00d68f;
+				--c33s: rgba(168, 224, 0, 0.85);
+			}
+
+			.card {
+				background-color: var(--c);
+				transition:
+					background-color 0.25s ease,
+					transform 0.15s ease,
+					box-shadow 0.25s ease;
+			}
+			.card:hover {
+				background-image: linear-gradient(
+					135deg,
+					var(--g1),
+					var(--g2),
+					var(--g3)
+				);
+				box-shadow: 0 25px 60px -12px var(--sh);
+			}
+			.card-1 {
+				--c: var(--c1);
+				--g1: var(--c1a);
+				--g2: var(--c1b);
+				--g3: var(--c1c);
+				--sh: var(--c1s);
+			}
+			.card-2 {
+				--c: var(--c2);
+				--g1: var(--c2a);
+				--g2: var(--c2b);
+				--g3: var(--c2c);
+				--sh: var(--c2s);
+			}
+			.card-3 {
+				--c: var(--c3);
+				--g1: var(--c3a);
+				--g2: var(--c3b);
+				--g3: var(--c3c);
+				--sh: var(--c3s);
+			}
+			.card-4 {
+				--c: var(--c4);
+				--g1: var(--c4a);
+				--g2: var(--c4b);
+				--g3: var(--c4c);
+				--sh: var(--c4s);
+			}
+			.card-5 {
+				--c: var(--c5);
+				--g1: var(--c5a);
+				--g2: var(--c5b);
+				--g3: var(--c5c);
+				--sh: var(--c5s);
+			}
+			.card-6 {
+				--c: var(--c6);
+				--g1: var(--c6a);
+				--g2: var(--c6b);
+				--g3: var(--c6c);
+				--sh: var(--c6s);
+			}
+			.card-7 {
+				--c: var(--c7);
+				--g1: var(--c7a);
+				--g2: var(--c7b);
+				--g3: var(--c7c);
+				--sh: var(--c7s);
+			}
+			.card-8 {
+				--c: var(--c8);
+				--g1: var(--c8a);
+				--g2: var(--c8b);
+				--g3: var(--c8c);
+				--sh: var(--c8s);
+			}
+			.card-9 {
+				--c: var(--c9);
+				--g1: var(--c9a);
+				--g2: var(--c9b);
+				--g3: var(--c9c);
+				--sh: var(--c9s);
+			}
+			.card-10 {
+				--c: var(--c10);
+				--g1: var(--c10a);
+				--g2: var(--c10b);
+				--g3: var(--c10c);
+				--sh: var(--c10s);
+			}
+			.card-11 {
+				--c: var(--c11);
+				--g1: var(--c11a);
+				--g2: var(--c11b);
+				--g3: var(--c11c);
+				--sh: var(--c11s);
+			}
+			.card-12 {
+				--c: var(--c12);
+				--g1: var(--c12a);
+				--g2: var(--c12b);
+				--g3: var(--c12c);
+				--sh: var(--c12s);
+			}
+			.card-13 {
+				--c: var(--c13);
+				--g1: var(--c13a);
+				--g2: var(--c13b);
+				--g3: var(--c13c);
+				--sh: var(--c13s);
+			}
+			.card-14 {
+				--c: var(--c14);
+				--g1: var(--c14a);
+				--g2: var(--c14b);
+				--g3: var(--c14c);
+				--sh: var(--c14s);
+			}
+			.card-15 {
+				--c: var(--c15);
+				--g1: var(--c15a);
+				--g2: var(--c15b);
+				--g3: var(--c15c);
+				--sh: var(--c15s);
+			}
+			.card-16 {
+				--c: var(--c16);
+				--g1: var(--c16a);
+				--g2: var(--c16b);
+				--g3: var(--c16c);
+				--sh: var(--c16s);
+			}
+			.card-17 {
+				--c: var(--c17);
+				--g1: var(--c17a);
+				--g2: var(--c17b);
+				--g3: var(--c17c);
+				--sh: var(--c17s);
+			}
+			.card-18 {
+				--c: var(--c18);
+				--g1: var(--c18a);
+				--g2: var(--c18b);
+				--g3: var(--c18c);
+				--sh: var(--c18s);
+			}
+			.card-19 {
+				--c: var(--c19);
+				--g1: var(--c19a);
+				--g2: var(--c19b);
+				--g3: var(--c19c);
+				--sh: var(--c19s);
+			}
+			.card-20 {
+				--c: var(--c20);
+				--g1: var(--c20a);
+				--g2: var(--c20b);
+				--g3: var(--c20c);
+				--sh: var(--c20s);
+			}
+			.card-21 {
+				--c: var(--c21);
+				--g1: var(--c21a);
+				--g2: var(--c21b);
+				--g3: var(--c21c);
+				--sh: var(--c21s);
+			}
+			.card-22 {
+				--c: var(--c22);
+				--g1: var(--c22a);
+				--g2: var(--c22b);
+				--g3: var(--c22c);
+				--sh: var(--c22s);
+			}
+			.card-23 {
+				--c: var(--c23);
+				--g1: var(--c23a);
+				--g2: var(--c23b);
+				--g3: var(--c23c);
+				--sh: var(--c23s);
+			}
+			.card-24 {
+				--c: var(--c24);
+				--g1: var(--c24a);
+				--g2: var(--c24b);
+				--g3: var(--c24c);
+				--sh: var(--c24s);
+			}
+			.card-25 {
+				--c: var(--c25);
+				--g1: var(--c25a);
+				--g2: var(--c25b);
+				--g3: var(--c25c);
+				--sh: var(--c25s);
+			}
+			.card-26 {
+				--c: var(--c26);
+				--g1: var(--c26a);
+				--g2: var(--c26b);
+				--g3: var(--c26c);
+				--sh: var(--c26s);
+			}
+			.card-27 {
+				--c: var(--c27);
+				--g1: var(--c27a);
+				--g2: var(--c27b);
+				--g3: var(--c27c);
+				--sh: var(--c27s);
+			}
+			.card-28 {
+				--c: var(--c28);
+				--g1: var(--c28a);
+				--g2: var(--c28b);
+				--g3: var(--c28c);
+				--sh: var(--c28s);
+			}
+			.card-29 {
+				--c: var(--c29);
+				--g1: var(--c29a);
+				--g2: var(--c29b);
+				--g3: var(--c29c);
+				--sh: var(--c29s);
+			}
+			.card-30 {
+				--c: var(--c30);
+				--g1: var(--c30a);
+				--g2: var(--c30b);
+				--g3: var(--c30c);
+				--sh: var(--c30s);
+			}
+			.card-31 {
+				--c: var(--c31);
+				--g1: var(--c31a);
+				--g2: var(--c31b);
+				--g3: var(--c31c);
+				--sh: var(--c31s);
+			}
+			.card-32 {
+				--c: var(--c32);
+				--g1: var(--c32a);
+				--g2: var(--c32b);
+				--g3: var(--c32c);
+				--sh: var(--c32s);
+			}
+			.card-33 {
+				--c: var(--c33);
+				--g1: var(--c33a);
+				--g2: var(--c33b);
+				--g3: var(--c33c);
+				--sh: var(--c33s);
+			}
+						/* ===== NEW · hero (full-width red highlight) + 3 vivid cards ===== */
+			/* .card-hero {
+				background-image: radial-gradient(
+						120% 95% at 10% 0%,
+						rgba(255, 255, 255, 0.3),
+						transparent 58%
+					),
+					linear-gradient(135deg, #ff5c7a 0%, #ff1f4b 32%, #e11d48 64%, #9f1239 100%);
+				box-shadow: 0 22px 60px -14px rgba(225, 29, 72, 0.8);
+			}
+			.card-hero:hover {
+				background-image: radial-gradient(
+						120% 95% at 10% 0%,
+						rgba(255, 255, 255, 0.42),
+						transparent 58%
+					),
+					linear-gradient(135deg, #ff7d94 0%, #ff3d63 32%, #f43f5e 64%, #be123c 100%);
+				box-shadow: 0 30px 80px -12px rgba(255, 61, 99, 0.95);
+			} */
+			 /* .card-hero {
+    background-image: radial-gradient(130% 100% at 50% 0%, rgba(255,255,255,0.22), transparent 60%),
+                      linear-gradient(135deg, #ff4d6d 0%, #e11d48 45%, #9f1239 100%);
+    box-shadow: 0 22px 60px -14px rgba(225, 29, 72, 0.85);
+}
+.card-hero:hover {
+    background-image: radial-gradient(130% 100% at 50% 0%, rgba(255,255,255,0.34), transparent 60%),
+                      linear-gradient(135deg, #ff7095 0%, #f43f5e 45%, #be123c 100%);
+    box-shadow: 0 30px 80px -12px rgba(255, 77, 109, 1);
+} */
+
+.card-hero {
+    background-image: linear-gradient(135deg, #ff4d6d 0%, #c9184a 55%, #800f2f 100%);
+    box-shadow: 0 22px 60px -14px rgba(201, 24, 74, 0.9);
+}
+.card-hero:hover {
+    background-image: linear-gradient(135deg, #d63f5b 0%, #e11d48 55%, #a4123f 100%);
+    box-shadow: 0 30px 50px -12px rgba(255, 80, 120, 1);
+}
+
+
+
+			/* 34 · Bright Emerald → Sky (independence) */
+			.card-34 {
+				--c: #10b981;
+				--g1: #4ade80;
+				--g2: #10b981;
+				--g3: #0ea5e9;
+				--sh: rgba(16, 185, 129, 0.85);
+			}
+			/* 35 · Bright Orange → Magenta (10% rule) */
+			.card-35 {
+				--c: #ff7b00;
+				--g1: #ffb020;
+				--g2: #ff7b00;
+				--g3: #ff2d78;
+				--sh: rgba(255, 123, 0, 0.9);
+			}
+			/* 36 · Bright Cyan → Blue → Violet (flow) */
+			.card-36 {
+				--c: #06b6d4;
+				--g1: #22d3ee;
+				--g2: #3b82f6;
+				--g3: #8b5cf6;
+				--sh: rgba(6, 182, 212, 0.9);
+			}
+			@keyframes nowGlow {
+				0%,
+				100% {
+					box-shadow:
+						0 0 0 0 rgba(255, 214, 0, 0.85),
+						0 0 18px rgba(255, 200, 0, 0.9);
+				}
+				50% {
+					box-shadow:
+						0 0 0 14px rgba(255, 214, 0, 0),
+						0 0 42px rgba(255, 232, 90, 1);
+				}
+			}
+			.now-btn {
+				transition: transform 0.15s ease;
+			}
+			.now-btn:hover {
+				transform: translateY(-1px) scale(1.04);
+			}
+			.now-btn.now-active {
+				animation: nowGlow 1.1s ease-in-out infinite;
+			}
+
+			.sparkle {
+				position: fixed;
+				z-index: 90;
+				pointer-events: none;
+				user-select: none;
+				line-height: 1;
+				font-weight: 900;
+				will-change: transform, opacity;
+			}
+			/* ==========================================
+     PFC OFFLINE — banner, modal, tabs, cards
+     ========================================== */
+
+			/* ---- Red banner card (only this stays red) ---- */
+			.pfc-banner {
+				background: linear-gradient(135deg, #dc2626, #b91c1c 55%, #991b1b);
+				transition:
+					transform 0.15s ease,
+					box-shadow 0.25s ease;
+			}
+			.pfc-banner:hover {
+				box-shadow: 0 25px 60px -12px rgba(220, 38, 38, 0.85);
+				transform: translateY(-3px) scale(1.01);
+			}
+			.pfc-banner:active {
+				transform: translateY(2px) scale(0.99);
+			}
+
+			/* ---- scrollbar inside modal ---- */
+			.pfc-scroll {
+				scrollbar-width: thin;
+				scrollbar-color: rgba(139, 92, 246, 0.35) transparent;
+			}
+			.pfc-scroll::-webkit-scrollbar {
+				width: 8px;
+			}
+			.pfc-scroll::-webkit-scrollbar-thumb {
+				background: rgba(139, 92, 246, 0.35);
+				border-radius: 9999px;
+			}
+			.pfc-scroll::-webkit-scrollbar-track {
+				background: transparent;
+			}
+
+			/* ---- peaceful modal background (light in both themes) ---- */
+			.pfc-card-peace {
+				background: linear-gradient(
+					160deg,
+					#faf5ff 0%,
+					#f5f3ff 45%,
+					#fdf4ff 100%
+				);
+			}
+
+			/* ---- tabs — soft pastel default, vivid gradient when active ---- */
+			.pfc-tab {
+				transition: all 0.15s ease;
+				border: 2px solid #e9d5ff;
+				color: #6b21a8;
+				background: rgba(255, 255, 255, 0.75);
+				cursor: pointer;
+			}
+			.pfc-tab:hover {
+				background: #ffffff;
+				transform: translateY(-1px);
+			}
+			.pfc-tab.active {
+				background: linear-gradient(135deg, #a855f7, #d946ef);
+				color: #ffffff;
+				border-color: transparent;
+				box-shadow: 0 10px 24px -6px rgba(168, 85, 247, 0.55);
+			}
+
+			/* ---- body budget cards — 7 distinct pastel colours ---- */
+			.budget-card {
+				border-radius: 18px;
+				border: 2px solid transparent;
+				transition: all 0.15s ease;
+			}
+			.budget-card:hover {
+				transform: translateY(-3px) scale(1.03);
+			}
+			.budget-card:active {
+				transform: scale(0.96);
+			}
+
+			.budget-card:nth-child(1) {
+				background: linear-gradient(160deg, #e0f2fe, #bae6fd);
+				border-color: #7dd3fc;
+				color: #075985;
+			} /* Air */
+			.budget-card:nth-child(2) {
+				background: linear-gradient(160deg, #cffafe, #a5f3fc);
+				border-color: #67e8f9;
+				color: #155e75;
+			} /* Water */
+			.budget-card:nth-child(3) {
+				background: linear-gradient(160deg, #fef3c7, #fde68a);
+				border-color: #fcd34d;
+				color: #78350f;
+			} /* Electrolytes */
+			.budget-card:nth-child(4) {
+				background: linear-gradient(160deg, #e0e7ff, #c7d2fe);
+				border-color: #a5b4fc;
+				color: #3730a3;
+			} /* Sleep */
+			.budget-card:nth-child(5) {
+				background: linear-gradient(160deg, #d1fae5, #a7f3d0);
+				border-color: #6ee7b7;
+				color: #065f46;
+			} /* Food */
+			.budget-card:nth-child(6) {
+				background: linear-gradient(160deg, #ffedd5, #fed7aa);
+				border-color: #fdba74;
+				color: #9a3412;
+			} /* Body Movement */
+			.budget-card:nth-child(7) {
+				background: linear-gradient(160deg, #fef9c3, #fef08a);
+				border-color: #fde047;
+				color: #713f12;
+			} /* Sunlight */
+
+			/* ---- tool cards — 8-colour cycle so all 45 look cheerful ---- */
+			.tool-card {
+				border-radius: 14px;
+				border: 1.5px solid transparent;
+				transition: all 0.15s ease;
+			}
+			.tool-card:hover {
+				transform: translateY(-2px);
+				filter: brightness(1.04);
+			}
+			.tool-card:active {
+				transform: scale(0.97);
+			}
+
+			.tool-card:nth-child(8n + 1) {
+				background: linear-gradient(135deg, #fce7f3, #fbcfe8);
+				border-color: #f9a8d4;
+				color: #831843;
+			}
+			.tool-card:nth-child(8n + 2) {
+				background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+				border-color: #c4b5fd;
+				color: #4c1d95;
+			}
+			.tool-card:nth-child(8n + 3) {
+				background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+				border-color: #7dd3fc;
+				color: #0c4a6e;
+			}
+			.tool-card:nth-child(8n + 4) {
+				background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+				border-color: #6ee7b7;
+				color: #064e3b;
+			}
+			.tool-card:nth-child(8n + 5) {
+				background: linear-gradient(135deg, #fef3c7, #fde68a);
+				border-color: #fcd34d;
+				color: #78350f;
+			}
+			.tool-card:nth-child(8n + 6) {
+				background: linear-gradient(135deg, #fae8ff, #f5d0fe);
+				border-color: #f0abfc;
+				color: #701a75;
+			}
+			.tool-card:nth-child(8n + 7) {
+				background: linear-gradient(135deg, #e0e7ff, #c7d2fe);
+				border-color: #a5b4fc;
+				color: #3730a3;
+			}
+			.tool-card:nth-child(8n + 8) {
+				background: linear-gradient(135deg, #ccfbf1, #99f6e4);
+				border-color: #5eead4;
+				color: #134e4a;
+			}
+			/* ---- "Don't Do This" cards — 6-color pastel caution cycle ---- */
+				.dont-card {
+					border-radius: 14px;
+					border-style: solid;
+					border-width: 1.5px 1.5px 1.5px 4px;
+					border-color: transparent;
+					transition: all 0.15s ease;
+				}
+				.dont-card:hover {
+					transform: translateY(-2px) scale(1.01);
+				}
+				.dont-card:active {
+					transform: scale(0.97);
+				}
+				.dont-card > span:first-child {
+					color: #fff !important;
+					box-shadow: 0 2px 6px -1px rgba(0, 0, 0, 0.25);
+				}
+
+				/* 1 · Rose */
+				.dont-card:nth-child(6n + 1) {
+					background: linear-gradient(135deg, #ffe4e6, #fecdd3);
+					border-color: #fda4af;
+					border-left-color: #e11d48;
+					color: #9f1239;
+				}
+				.dont-card:nth-child(6n + 1) > span:first-child {
+					background: linear-gradient(135deg, #fb7185, #e11d48) !important;
+				}
+
+				/* 2 · Peach */
+				.dont-card:nth-child(6n + 2) {
+					background: linear-gradient(135deg, #ffedd5, #fed7aa);
+					border-color: #fdba74;
+					border-left-color: #ea580c;
+					color: #9a3412;
+				}
+				.dont-card:nth-child(6n + 2) > span:first-child {
+					background: linear-gradient(135deg, #fb923c, #ea580c) !important;
+				}
+
+				/* 3 · Amber */
+				.dont-card:nth-child(6n + 3) {
+					background: linear-gradient(135deg, #fef3c7, #fde68a);
+					border-color: #fcd34d;
+					border-left-color: #d97706;
+					color: #78350f;
+				}
+				.dont-card:nth-child(6n + 3) > span:first-child {
+					background: linear-gradient(135deg, #fbbf24, #d97706) !important;
+				}
+
+				/* 4 · Fuchsia */
+				.dont-card:nth-child(6n + 4) {
+					background: linear-gradient(135deg, #fae8ff, #f5d0fe);
+					border-color: #f0abfc;
+					border-left-color: #c026d3;
+					color: #701a75;
+				}
+				.dont-card:nth-child(6n + 4) > span:first-child {
+					background: linear-gradient(135deg, #e879f9, #c026d3) !important;
+				}
+
+				/* 5 · Violet */
+				.dont-card:nth-child(6n + 5) {
+					background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+					border-color: #c4b5fd;
+					border-left-color: #7c3aed;
+					color: #4c1d95;
+				}
+				.dont-card:nth-child(6n + 5) > span:first-child {
+					background: linear-gradient(135deg, #a78bfa, #7c3aed) !important;
+				}
+
+				/* 6 · Deep Rose */
+				.dont-card:nth-child(6n + 6) {
+					background: linear-gradient(135deg, #fecdd3, #fda4af);
+					border-color: #fb7185;
+					border-left-color: #9f1239;
+					color: #881337;
+				}
+				.dont-card:nth-child(6n + 6) > span:first-child {
+					background: linear-gradient(135deg, #f43f5e, #9f1239) !important;
+				}
+			
+			/* ---- pulsing "What to do Now?" button (now purple) ---- */
+			@keyframes nowAskPulse {
+				0%,
+				100% {
+					box-shadow:
+						0 0 0 0 rgba(168, 85, 247, 0.55),
+						0 8px 24px -6px rgba(168, 85, 247, 0.35);
+				}
+				50% {
+					box-shadow:
+						0 0 0 10px rgba(168, 85, 247, 0),
+						0 8px 30px -6px rgba(168, 85, 247, 0.45);
+				}
+			}
+			.now-ask {
+				animation: nowAskPulse 2s ease-in-out infinite;
+			}
+		</style>
+	</head>
+
+	<body
+		class="min-h-screen bg-violet-100 text-violet-950 transition-colors duration-500 dark:bg-[#0e0618] dark:text-violet-50"
+	>
+		<div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+			<div
+				class="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-orange-400/30 blur-3xl dark:bg-orange-500/12"
+			></div>
+			<div
+				class="absolute -right-24 top-10 h-80 w-80 rounded-full bg-teal-400/30 blur-3xl dark:bg-teal-500/12"
+			></div>
+			<div
+				class="absolute top-1/3 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-fuchsia-400/25 blur-3xl dark:bg-fuchsia-500/12"
+			></div>
+			<div
+				class="absolute top-2/3 -left-20 h-72 w-72 rounded-full bg-sky-400/25 blur-3xl dark:bg-sky-500/12"
+			></div>
+			<div
+				class="absolute -bottom-24 left-1/4 h-72 w-72 rounded-full bg-violet-400/35 blur-3xl dark:bg-violet-600/18"
+			></div>
+			<div
+				class="absolute -bottom-24 right-0 h-72 w-72 rounded-full bg-rose-400/25 blur-3xl dark:bg-rose-500/12"
+			></div>
+		</div>
+
+		<div class="flex min-h-screen flex-col">
+			<header
+				class="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-5 pt-7"
+			>
+				<div
+					class="flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.3em] text-violet-500 dark:text-violet-300"
+				>
+					<span class="text-base">🧘</span><span>Peace</span>
+				</div>
+				<button
+					id="themeBtn"
+					type="button"
+					aria-label="Toggle dark mode"
+					class="flex h-11 w-11 items-center justify-center rounded-2xl border-2 border-white border-b-4 border-b-white/70 bg-white/80 text-lg shadow-md transition-all duration-150 hover:-translate-y-0.5 hover:bg-white active:translate-y-[3px] active:border-b-2 dark:border-white/80 dark:border-b-white/50 dark:bg-violet-950/80 dark:hover:bg-violet-900"
+				>
+					<span class="dark:hidden">🌙</span>
+					<span class="hidden dark:inline">☀️</span>
+				</button>
+			</header>
+			<!-- ===== PFC OFFLINE — RED BANNER (above heading) ===== -->
+			<div class="mt-7 px-5">
+				<div class="mx-auto w-full max-w-2xl">
+					<button
+						type="button"
+						id="pfcBtn"
+						class="pfc-banner group flex w-full items-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-4 text-left text-white shadow-xl"
+					>
+						<span class="text-3xl">🧠</span>
+						<span class="min-w-0 flex-1">
+							<span
+								class="block text-xl font-black leading-tight drop-shadow-sm sm:text-2xl"
+								>PFC Feels Offline?</span
+							>
+							<span
+								class="block text-[10px] font-extrabold uppercase tracking-[0.22em] text-white/85 sm:text-[11px]"
+							>
+Feeling like not up to level of brain functioning?
+
+							</span>
+						</span>
+						<span
+							class="shrink-0 rounded-xl border-b-2 border-white/50 bg-white/20 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.18em] sm:text-[11px]"
+						>
+							Open →
+						</span>
+					</button>
+				</div>
+			</div>
+
+			<div class="mt-7 px-5 text-center">
+				<h1
+					class="text-3xl font-black tracking-tight text-violet-900 sm:text-5xl dark:text-violet-50"
+				>
+					Want Peace of Mind?
+				</h1>
+				<p
+					class="mx-auto mt-3 max-w-md text-sm font-bold text-violet-500 sm:text-base dark:text-violet-300"
+				>
+					Tap a card. Take one breath. Do the next right thing.
+				</p>
+			</div>
+
+			<main class="flex flex-1 items-center justify-center px-5 py-9 sm:py-12">
+				<div class="flex w-full max-w-7xl flex-wrap justify-center gap-4">
+								<!-- NEW 0 · FULL-WIDTH HERO — icon left · text center · pill right -->
+<button
+    type="button"
+    data-card
+    class="card-hero group flex w-full flex-row items-center justify-between gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-4 py-6 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 active:translate-y-[4px] active:border-b-4 sm:gap-5 sm:px-8 sm:py-8"
+>
+    <!-- Left · icon -->
+    <span class="shrink-0 text-6xl leading-none sm:text-8xl">🤷‍♀️</span>
+
+    <!-- Center · text -->
+    <span class="min-w-0 flex-1">
+        <span
+            class="block text-lg font-black leading-tight text-white drop-shadow-sm sm:text-3xl"
+        >
+            I'll do it anyway —
+			<!-- <br class="hidden sm:block" /> -->
+            even if nobody agrees.
+        </span>
+        <span
+            class="mt-1.5 block text-[14px] font-bold leading-relaxed text-white/90 sm:mt-2 sm:text-[15px]"
+        >
+            Because it's <span class="font-black">my monkey 🐵</span>,
+            <span class="font-black">my priority 🎯</span>, and it is
+            <span class="font-black">within my control 🧭</span>.
+        </span>
+    </span>
+
+    <!-- Right · tap to pause -->
+    <span
+        class="shrink-0 rounded-xl border-b-2 border-white/50 bg-white/20 px-2.5 py-1.5 text-[9px] font-extrabold uppercase tracking-[0.18em] text-white sm:px-3 sm:text-[10px]"
+    >
+        Tap to pause
+    </span>
+</button>
+					<!-- NEW 34 · Independence -->
+					<button
+						type="button"
+						data-card
+						class="card card-34 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Become as Much<br />Independent as<br />You Can 🕊️
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							Every skill you own is one less thing to depend on —
+							<span class="font-black">help becomes a bonus, not a need</span> 🔓
+						</p>
+						<span
+							class="text-[10px] font-extrabold uppercase tracking-[0.22em] text-white/85 transition group-hover:text-white"
+							>Tap to pause</span
+						>
+					</button>
+
+					<!-- NEW 35 · The 10% Rule -->
+					<button
+						type="button"
+						data-card
+						class="card card-35 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Task Too Big to Start? ✂️
+						</h1>
+						<p
+							class="text-sm font-black uppercase leading-tight tracking-[0.15em] text-white"
+						>
+							Cut it to 10%<br />and start that ⚡
+						</p>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							If it feels unable to do —<br />shrink it, then
+							<span class="font-black">just begin</span> 🚶
+						</p>
+					</button>
+
+					<!-- NEW 36 · Go with the Flow -->
+					<button
+						type="button"
+						data-card
+						class="card card-36 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-2xl font-black leading-snug text-white drop-shadow-sm sm:text-3xl"
+						>
+							Go with the FLOW 🌊
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/95">
+							Much of life needs no over-thinking —<br />
+							be <span class="font-black">spontaneous</span>, let it move 🍃
+						</p>
+						<span
+							class="text-[10px] font-extrabold uppercase tracking-[0.22em] text-white/85"
+						>
+							No need to analyse everything 🌀
+						</span>
+					</button>
+					<!-- 1 -->
+					<button
+						type="button"
+						data-card
+						class="card card-1 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Not my Monkey 🐵<br />Not my Circus 🎡
+						</h1>
+						<span
+							class="text-[10px] font-extrabold uppercase tracking-[0.22em] text-white/80 transition group-hover:text-white"
+							>Tap to pause</span
+						>
+					</button>
+
+					<!-- 2 -->
+					<button
+						type="button"
+						data-card
+						class="card card-2 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Focus on what's<br />in my control only? 🎯
+						</h1>
+						<span
+							class="text-[10px] font-extrabold uppercase tracking-[0.22em] text-white/80 transition group-hover:text-white"
+							>Tap to pause</span
+						>
+					</button>
+
+					<!-- 3 -->
+					<button
+						type="button"
+						data-card
+						class="card card-3 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							क्या फरक पड़ता है 🤷
+							<span
+								class="mt-1 block text-[11px] font-extrabold uppercase tracking-[0.22em] text-white/85 sm:text-xs"
+							>
+								Kya pharak padtha hai
+							</span>
+						</h1>
+						<span
+							class="text-[11px] font-extrabold uppercase tracking-[0.2em] text-white/85"
+						>
+							✨ All is Well ✨
+						</span>
+					</button>
+
+					<!-- 4 -->
+					<button
+						type="button"
+						data-card
+						class="card card-4 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Good Enough 🌱<br /><span class="text-white/75">vs</span> Perfect
+							✨
+						</h1>
+						<span
+							class="text-[10px] font-extrabold uppercase tracking-[0.22em] text-white/80 transition group-hover:text-white"
+							>Progress over perfection</span
+						>
+					</button>
+
+					<!-- 5 -->
+					<button
+						type="button"
+						data-card
+						class="card card-5 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Limbic Friction 🧠<br />is Inevitable
+						</h1>
+						<p class="text-xs font-bold leading-relaxed text-white/90">
+							Keep going — it's not permanent,<br />it's temporary 🔥
+						</p>
+					</button>
+
+					<!-- 6 -->
+					<button
+						type="button"
+						data-card
+						class="card card-6 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Prediction Error 🎯
+						</h1>
+						<p class="text-xs font-bold leading-relaxed text-white/90">
+							It's okay you find a not-working way —<br />change the plan and
+							move on 🔄
+						</p>
+					</button>
+
+					<!-- 7 -->
+					<button
+						type="button"
+						data-card
+						class="card card-7 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							All Green Lights 🚦<br />vs Start
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							Do I need to know everything to start acting?
+						</p>
+						<span
+							class="text-[9px] font-extrabold uppercase tracking-[0.25em] text-white/70"
+							>— vs —</span
+						>
+						<p class="text-[11px] font-bold leading-relaxed text-white/95">
+							Do I know enough to take the first small step? 🚶
+						</p>
+					</button>
+
+					<!-- 8 -->
+					<button
+						type="button"
+						data-card
+						class="card card-8 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Process over<br />Outcome 🌊
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							Value an experience without demanding it continues —
+							<span class="font-black">Ichigo Ichie</span> 🍃
+						</p>
+						<span
+							class="text-[9px] font-extrabold uppercase tracking-[0.22em] text-white/80"
+						>
+							Preventable loss vs Unavoidable loss ⚖️
+						</span>
+					</button>
+
+					<!-- 9 -->
+					<button
+						type="button"
+						data-card
+						class="card card-9 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-2xl font-black leading-snug text-white drop-shadow-sm sm:text-3xl"
+						>
+							Money Speaks 💰
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							Only resources are <span class="font-black">time</span>,
+							<span class="font-black">energy</span> and
+							<span class="font-black">money</span> ⏳⚡💵
+						</p>
+					</button>
+
+					<!-- 10 -->
+					<button
+						type="button"
+						data-card
+						class="card card-10 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-2xl font-black leading-snug text-white drop-shadow-sm sm:text-3xl"
+						>
+							Body Budget 🫀
+						</h1>
+						<p class="text-xs font-bold leading-relaxed text-white/90">
+							Every choice spends energy —<br />rest is part of the plan 🔋
+						</p>
+					</button>
+
+					<!-- 11 -->
+					<button
+						type="button"
+						data-card
+						class="card card-11 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Emotional<br />Granularity 🎨
+						</h1>
+						<p class="text-xs font-bold leading-relaxed text-white/90">
+							Name the feeling precisely —<br />explain it to at least one
+							person 💬
+						</p>
+					</button>
+
+					<!-- 12 -->
+					<button
+						type="button"
+						data-card
+						class="card card-12 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Consistency &<br />Compounding 📈
+						</h1>
+						<p class="text-xs font-bold leading-relaxed text-white/90">
+							Small steps somehow lead to change —<br />trust the process 🌱
+						</p>
+					</button>
+
+					<!-- 13 -->
+					<button
+						type="button"
+						data-card
+						class="card card-13 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Determinism 🧬<br /><span class="text-white/80"
+								>No Free Will</span
+							>
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							From genes to last second.<br />
+							You think you can connect the dots? Really? 🧩
+						</p>
+					</button>
+
+					<!-- 14 -->
+					<button
+						type="button"
+						data-card
+						class="card card-14 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-2xl font-black leading-snug text-white drop-shadow-sm sm:text-3xl"
+						>
+							Be Like Water 💧
+						</h1>
+						<p class="text-xs font-bold leading-relaxed text-white/90">
+							Be hungry. Be foolish. 🌊
+						</p>
+					</button>
+
+					<!-- 15 -->
+					<button
+						type="button"
+						data-card
+						class="card card-15 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-2xl font-black leading-snug text-white drop-shadow-sm sm:text-3xl"
+						>
+							Be Like Tortoise 🐢
+						</h1>
+						<p class="text-xs font-bold leading-relaxed text-white/90">
+							Slow and steady wins —<br />Krishna uses it too 🕉️
+						</p>
+					</button>
+
+					<!-- 16 -->
+					<button
+						type="button"
+						data-card
+						class="card card-16 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Fox & Sour<br />Grapes 🍇
+						</h1>
+						<p class="text-xs font-bold leading-relaxed text-white/90">
+							Can't reach it?<br />Maybe it was never yours 🦊
+						</p>
+					</button>
+
+					<!-- 17 -->
+					<button
+						type="button"
+						data-card
+						class="card card-17 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-3xl font-black leading-snug text-white drop-shadow-sm sm:text-4xl"
+						>
+							80 / 20 🎯
+						</h1>
+						<p
+							class="text-sm font-black uppercase leading-tight tracking-[0.2em] text-white"
+						>
+							Prioritize<br />Heavily
+						</p>
+					</button>
+
+					<!-- 18 — Pink · Comparison -->
+					<button
+						type="button"
+						data-card
+						class="card card-18 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Comparison ⚖️
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							Worst thing you can do to yourself —<br />
+							yet the way to grow. Choose wisely.
+						</p>
+						<p
+							class="text-[10px] font-extrabold uppercase tracking-[0.18em] text-white/85"
+						>
+							Learning from Other<br />vs<br />Comparison wearing Learning
+							Cloths 🎓
+						</p>
+						<span
+							class="text-[10px] font-extrabold uppercase tracking-[0.2em] text-white/85"
+						>
+							Especially social media 📱 be careful
+						</span>
+					</button>
+
+					<!-- 19 · Vivid Tangerine -->
+					<button
+						type="button"
+						data-card
+						class="card card-19 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Have a Routine 🔄<br />Break the Routine
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							Once a while: do <span class="font-black">novice stuff</span> 🌱
+						</p>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							Have an awe moment — <span class="font-black">Misogi</span> 🌊
+						</p>
+					</button>
+
+					<!-- 20 · Hot Pink -->
+					<button
+						type="button"
+						data-card
+						class="card card-20 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Half Full 🌗<br /><span class="text-white/75">vs</span> Half Empty
+							🌑
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							Choice is yours — see positive or negative
+						</p>
+						<p class="text-[11px] font-bold leading-relaxed text-white/95">
+							Don't forget: sometimes
+							<span class="font-black">negative works as motivation</span>
+							better than positive hope 🔥
+						</p>
+					</button>
+
+					<!-- 21 · Vivid Rose Red -->
+					<button
+						type="button"
+						data-card
+						class="card card-21 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-lg font-black uppercase leading-tight tracking-tight text-white drop-shadow-sm sm:text-xl"
+						>
+							Accept — Doing<br />Everything is<br />NOT Possible 🚫
+						</h1>
+						<p
+							class="text-sm font-black uppercase leading-tight tracking-[0.15em] text-white"
+						>
+							Choosing ONE Task<br />= Saying NO to 100
+						</p>
+						<p class="text-xs font-bold leading-relaxed text-white/90">
+							100% efficiency in every to-do<br />is also not possible ⚡
+						</p>
+						<span
+							class="text-[10px] font-bold uppercase tracking-[0.18em] text-white/80"
+						>
+							Some are high, some are pass level
+						</span>
+					</button>
+
+					<!-- 22 · Bright Emerald -->
+					<button
+						type="button"
+						data-card
+						class="card card-22 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Have a Flow<br />Session a Day 🌊
+						</h1>
+						<p class="text-xs font-bold leading-relaxed text-white/95">
+							24/7 flow not possible —<br /><span class="font-black"
+								>Be practical</span
+							>
+							⏰
+						</p>
+					</button>
+
+					<!-- 23 · Bright Violet -->
+					<button
+						type="button"
+						data-card
+						class="card card-23 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Emotions Are<br />Not Permanent 🌤️
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							They change — use the
+							<span class="font-black">RULER</span> principle 🧭
+						</p>
+						<span
+							class="text-[10px] font-extrabold uppercase tracking-[0.2em] text-white/85"
+						>
+							Even happiness requires Unhappiness ☯️
+						</span>
+					</button>
+
+					<!-- 24 · Bright Golden -->
+					<button
+						type="button"
+						data-card
+						class="card card-24 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Buy Gear<br />Over Stuff 🎒
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/95">
+							Focus on what you have<br />and use it 🛠️
+						</p>
+						<span
+							class="text-[11px] font-black uppercase tracking-[0.22em] text-white"
+						>
+							Need vs Want?
+						</span>
+					</button>
+
+					<!-- 25 · Vivid Ocean Blue -->
+					<button
+						type="button"
+						data-card
+						class="card card-25 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Painful Hard Task ⛰️
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							The phase is not lifelong — often
+							<span class="font-black">minutes to hours</span>, not even days ⏳
+						</p>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							It's okay to have a hard day —<br />or even a
+							<span class="font-black">hell week</span> 🔥
+						</p>
+						<span
+							class="text-[11px] font-extrabold uppercase tracking-[0.22em] text-white"
+						>
+							You can tolerate 💪
+						</span>
+					</button>
+					<!-- 26 — Bright Crimson · Make NO your default -->
+					<button
+						type="button"
+						data-card
+						class="card card-26 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-2xl font-black leading-snug text-white drop-shadow-sm sm:text-3xl"
+						>
+							Make NO your<br />Default ⛔
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							The default answer is
+							<span class="font-black">no</span> —<br />"yes" must earn its
+							place ✅
+						</p>
+					</button>
+
+					<!-- 27 — Bright Turquoise · Helping Nature -->
+					<button
+						type="button"
+						data-card
+						class="card card-27 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Helping Nature 🤝<br />Double-Edged Sword
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							Use it wisely ⚖️
+						</p>
+						<p class="text-[11px] font-bold leading-relaxed text-white/95">
+							In this algorithm-driven world, if you keep listening, people will
+							vent such a way that you
+							<span class="font-black">lost peace of mind</span> — just because
+							of excess listening itself 📱
+						</p>
+					</button>
+
+					<!-- 28 — Electric Blue · Want to Experiment -->
+					<button
+						type="button"
+						data-card
+						class="card card-28 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Want to<br />Experiment? 🧪
+						</h1>
+						<p
+							class="text-sm font-black uppercase leading-tight tracking-[0.18em] text-white"
+						>
+							Then be ready<br />to fail more 💥
+						</p>
+					</button>
+					<!-- 29 — Bright Lavender · Same thought repeating -->
+					<button
+						type="button"
+						data-card
+						class="card card-29 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Same Thought<br />Repeating Over &amp; Over? 🔁
+						</h1>
+						<p class="text-[15px] font-bold leading-relaxed text-white/95">
+							<span class="font-black">Type it</span>, or
+							<span class="font-black">write it down</span>, or
+							<span class=" text-[18px] font-extrabold">tell someone</span> 🗣️ , <br> <br>
+							<span class="font-black text-[20px] bg-fuchsia-600 p-2 rounded-xl">Take atomic step ACTION</span>
+						</p>
+					</button>
+
+					<!-- 30 — Bright Peach · What is vs what my brain projecting -->
+					<button
+						type="button"
+						data-card
+						class="card card-30 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							What Is 🎯<br /><span class="text-white/75">vs</span> What My
+							Brain Projecting 🎭
+						</h1>
+                        <h3 class="text-[13px] font-black leading-snug text-white drop-shadow-sm sm:text-xl">Whats the story I am narrating , That narrative has no more access to the actual future than a random dream does. </h3>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							While in that internal spiral, identifying the level of
+							<span class="font-black">metacognition</span> is possible
+							<span class="font-black">only through practice</span> 🧠
+						</p>
+					</button>
+
+					<!-- 31 — Bright Mint · Earlier stopping into rabbit hole -->
+					<button
+						type="button"
+						data-card
+						class="card card-31 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-2xl font-black leading-snug text-white drop-shadow-sm sm:text-3xl"
+						>
+							Earlier Stopping<br />into Rabbit Hole 🐇🕳️
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/90">
+							<span class="font-black">Better</span> — catch it sooner ⏹️
+						</p>
+					</button>
+					<!-- 32 — Bright Periwinkle · Can't control others' mental health -->
+					<button
+						type="button"
+						data-card
+						class="card card-32 group flex min-h-[230px] w-full flex-col items-center justify-center gap-3 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-lg font-black leading-snug text-white drop-shadow-sm sm:text-xl"
+						>
+							You Can't Control 👥<br />Others' Mental Health —<br />Including
+							Your Kids 🧒
+						</h1>
+						<p
+							class="text-lg font-black uppercase leading-tight tracking-[0.18em] text-white sm:text-xl"
+						>
+							Accept It 🫱
+						</p>
+					</button>
+
+					<!-- 33 — Electric Lime · Forgetting what we already have -->
+					<button
+						type="button"
+						data-card
+						class="card card-33 group flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]"
+					>
+						<h1
+							class="text-xl font-black leading-snug text-white drop-shadow-sm sm:text-2xl"
+						>
+							Forgetting What<br />We Already Have 🙈
+						</h1>
+						<p class="text-[11px] font-bold leading-relaxed text-white/95">
+							Just <span class="font-black">recall what I have</span> 🧠
+						</p>
+						<p
+							class="text-sm font-black uppercase leading-tight tracking-[0.15em] text-white"
+						>
+							Many means many<br />are already fulfilled ✅
+						</p>
+					</button>
+				</div>
+			</main>
+
+			<footer
+				class="pb-7 text-center text-[11px] font-bold uppercase tracking-[0.3em] text-violet-400 dark:text-violet-500"
+			>
+				one breath at a time
+			</footer>
+		</div>
+
+		<!-- ===== GOLDEN MODAL ===== -->
+		<div
+			id="overlay"
+			class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6"
+		>
+			<div
+				id="backdrop"
+				class="absolute inset-0 bg-[#0b0413]/80 opacity-0 backdrop-blur-md transition-opacity duration-300 dark:bg-black/85"
+			></div>
+
+			<div
+				id="goldCard"
+				role="dialog"
+				aria-modal="true"
+				aria-labelledby="goldTitle"
+				class="relative z-10 w-full max-w-lg translate-y-4 scale-90 rounded-[30px] border-4 border-amber-400 border-b-[8px] border-b-amber-600 bg-gradient-to-b from-yellow-100 via-amber-200 to-yellow-300 px-6 py-9 text-center opacity-0 shadow-[0_25px_90px_-10px_rgba(251,191,36,0.9)] transition-all duration-300 ease-out sm:px-10 sm:py-11"
+			>
+				<div class="text-4xl">🧘</div>
+				<p
+					class="mt-3 text-[10px] font-extrabold uppercase tracking-[0.35em] text-amber-800 sm:text-xs"
+				>
+					Breathe. Right here.
+				</p>
+
+				<h2
+					id="goldTitle"
+					class="mt-5 text-2xl font-black leading-tight text-amber-950 sm:text-4xl"
+				>
+					What you can do
+					<button
+						id="nowBtn"
+						type="button"
+						class="now-btn mx-1 inline-block rounded-2xl border-b-4 border-amber-700 bg-gradient-to-b from-yellow-200 to-amber-500 px-3 py-0.5 align-middle text-amber-950"
+					>
+						Now</button
+					>?
+				</h2>
+
+				<p
+					id="nowMsg"
+					class="mt-6 translate-y-2 text-sm font-bold text-amber-900 opacity-0 transition-all duration-500 sm:text-base"
+				>
+					Yes —
+					<span class="underline decoration-amber-600 decoration-4">Now</span>.
+					Not today, not tomorrow, not after a year.<br />
+					Just <span class="font-black text-amber-950">NOW</span>. ✨
+				</p>
+
+				<button
+					id="closeBtn"
+					type="button"
+					class="mt-8 rounded-2xl border-b-4 border-amber-950 bg-amber-900 px-7 py-3 font-extrabold text-amber-50 transition-all duration-150 hover:-translate-y-0.5 hover:bg-amber-950 active:translate-y-[3px] active:border-b-0"
+				>
+					Close
+				</button>
+			</div>
+		</div>
+		<!-- ===== PFC OFFLINE MODAL — peaceful light theme ===== -->
+		<div
+			id="pfcOverlay"
+			class="fixed inset-0 z-[60] hidden items-center justify-center p-3 sm:p-6"
+		>
+			<div
+				id="pfcBackdrop"
+				class="absolute inset-0 bg-[#0b0413]/80 opacity-0 backdrop-blur-md transition-opacity duration-300"
+			></div>
+
+			<div
+				id="pfcCard"
+				role="dialog"
+				aria-modal="true"
+				aria-labelledby="pfcTitle"
+				class="pfc-card-peace relative z-10 w-full max-w-2xl translate-y-4 scale-95 rounded-[30px] border-4 border-violet-200 border-b-[8px] border-b-violet-400 text-violet-900 opacity-0 shadow-[0_25px_90px_-10px_rgba(139,92,246,.45)] transition-all duration-300 ease-out"
+			>
+				<button
+					id="pfcClose"
+					type="button"
+					aria-label="Close"
+					class="absolute right-3 top-3 z-20 flex h-9 w-9 items-center justify-center rounded-xl border-2 border-violet-200 bg-violet-100 text-base font-black text-violet-700 transition hover:bg-violet-200 active:scale-95"
+				>
+					✕
+				</button>
+
+				<div
+					class="pfc-scroll max-h-[90vh] overflow-y-auto px-5 py-7 sm:px-8 sm:py-9"
+				>
+					<!-- Header -->
+					<div class="text-center">
+						<div class="text-4xl">🧠</div>
+						<h2
+							id="pfcTitle"
+							class="mt-2 text-2xl font-black leading-tight text-violet-900 sm:text-3xl"
+						>
+							Are you sure? 🤔
+						</h2>
+						<p class="mt-1 text-sm font-bold text-violet-600 sm:text-base">
+							Feeling like not up to level of brain functioning?
+							<br>
+							<p class="mt-1 text-sm font-bold text-red-700 sm:text-base"> Pick one. Not the best one, not the most comprehensive one. The one with the absolute lowest entry cost that you will actually do now.
+</p>
+						</p>
+					</div>
+
+					<!-- WHAT TO DO NOW? button (above the explanation & tabs) -->
+					<div class="mt-6 flex justify-center">
+						<button
+							id="pfcRevealBtn"
+							type="button"
+							class="now-ask rounded-2xl border-b-4 border-purple-800 bg-gradient-to-b from-fuchsia-500 to-purple-600 px-7 py-3 text-base font-black uppercase tracking-[0.12em] text-white transition-all duration-150 hover:-translate-y-0.5 hover:from-fuchsia-400 hover:to-purple-500 active:translate-y-[3px] active:border-b-0 sm:text-lg"
+						>
+							What to do Now? 👇
+						</button>
+						
+					</div>
+
+					<!-- Explanation — soft violet box -->
+					<div
+						class="mt-6 rounded-2xl border-2 border-violet-200 bg-violet-100/80 p-4 sm:p-5"
+					>
+						<p
+							class="text-sm font-bold leading-relaxed text-violet-800 sm:text-[15px]"
+						>
+							When the
+							<span class="font-black text-violet-950"
+								>prefrontal cortex is offline</span
+							>, the
+							<span class="font-black">amygdala and limbic system</span> take
+							control. Even the memory circuits available are busy
+							<span class="font-black">searching for threat</span> — so
+							everything reads <span class="font-black">negative</span>.
+						</p>
+						<p
+							class="mt-3 text-sm font-bold leading-relaxed text-violet-700 sm:text-[15px]"
+						>
+							Yes, you know
+							<span class="font-black text-violet-950"
+								>positive exists in your brain too</span
+							>
+							— but right now you
+							<span class="font-black text-violet-950">can't access it</span>.
+							The brain may keep telling you the same stuff, keep spiraling,
+							etc. It may keep focusing on the same loop, repeating the same
+							out-of-control stuff.
+						</p>
+						<p
+							class="mt-3 text-sm font-bold leading-relaxed text-violet-700 sm:text-[15px]"
+						>
+							Especially at this time:
+							<span class="font-black text-violet-950"
+								>"If I think more I'll get the answer"</span
+							>
+							— but you just end up in the same loop, because
+							<span class="font-black"
+								>access to memory is also not available</span
+							>.
+							<span class="font-black text-violet-950"
+								>Journaling also won't help.</span
+							>
+						</p>
+					</div>
+
+					<!-- HIDDEN until "What to do Now?" is clicked -->
+					<div id="pfcTools" class="hidden">
+						<!-- TABS -->
+						<div class="mt-6 grid grid-cols-1 gap-2 sm:grid-cols-3">
+							<button
+								type="button"
+								data-pfc-tab="budget"
+								class="pfc-tab active rounded-2xl px-4 py-3 text-[13px] font-black uppercase tracking-[0.08em] sm:text-sm"
+							>
+								💪 Check Basic Body Budget
+							</button>
+							<button
+								type="button"
+								data-pfc-tab="tools"
+								class="pfc-tab rounded-2xl px-4 py-3 text-[13px] font-black uppercase tracking-[0.08em] sm:text-sm"
+							>
+								🧰 Try Any of This
+							</button>
+							<button
+								type="button"
+								data-pfc-tab="dont"
+								class="pfc-tab rounded-2xl px-4 py-3 text-[13px] font-black uppercase tracking-[0.08em] sm:text-sm"
+							>
+								🚫 Don't Do This
+							</button>
+						</div>
+
+						<!-- TAB 1 — BODY BUDGET -->
+						<div data-pfc-panel="budget" class="mt-5">
+							<p
+								class="text-center text-[11px] font-extrabold uppercase tracking-[0.22em] text-violet-500"
+							>
+								First — do anything from these. Go on.
+							</p>
+
+							<div class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
+								<div
+									class="budget-card flex flex-col items-center justify-center gap-1 px-3 py-4 text-center"
+								>
+									<span class="text-2xl">🌬️</span
+									><span class="text-sm font-black">Air</span>
+								</div>
+								<div
+									class="budget-card flex flex-col items-center justify-center gap-1 px-3 py-4 text-center"
+								>
+									<span class="text-2xl">💧</span
+									><span class="text-sm font-black">Water</span>
+								</div>
+								<div
+									class="budget-card flex flex-col items-center justify-center gap-1 px-3 py-4 text-center"
+								>
+									<span class="text-2xl">🧂</span
+									><span class="text-sm font-black">Electrolytes</span>
+								</div>
+								<div
+									class="budget-card flex flex-col items-center justify-center gap-1 px-3 py-4 text-center"
+								>
+									<span class="text-2xl">😴</span
+									><span class="text-sm font-black">Sleep</span>
+								</div>
+								<div
+									class="budget-card flex flex-col items-center justify-center gap-1 px-3 py-4 text-center"
+								>
+									<span class="text-2xl">🍎</span
+									><span class="text-sm font-black">Food</span>
+								</div>
+								<div
+									class="budget-card flex flex-col items-center justify-center gap-1 px-3 py-4 text-center"
+								>
+									<span class="text-2xl">🏃</span
+									><span class="text-sm font-black">Body Movement</span>
+								</div>
+								<div
+									class="budget-card col-span-2 flex flex-col items-center justify-center gap-1 px-3 py-4 text-center sm:col-span-1"
+								>
+									<span class="text-2xl">☀️</span
+									><span class="text-sm font-black">Sunlight</span>
+								</div>
+							</div>
+
+							<p
+								class="mt-5 rounded-2xl border-2 border-violet-200 bg-violet-100/80 px-4 py-3 text-center text-xs font-bold leading-relaxed text-violet-700"
+							>
+								If not able to do these — then
+								<span class="font-black text-violet-950">try the next tab</span>
+								👉
+							</p>
+						</div>
+
+						<!-- TAB 2 — TRY ANY OF THIS -->
+						<div data-pfc-panel="tools" class="mt-5 hidden">
+							<p
+								class="text-center text-[11px] font-extrabold uppercase tracking-[0.22em] text-violet-500"
+							>
+								67 ways to come back online
+								<br>
+								
+							</p>
+
+							<div class="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">😮‍💨</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Psychological Sigh (3–5×)</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🌬️</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Deep Exhale</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🟦</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Box Breathing</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">👃</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Alternative Nostril Breathing</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🛌</span
+									><span class="text-[12px] font-bold leading-tight">NSDR</span>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🚶‍♂️</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Body Scan → Mental Walk</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🧘</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Transcendence Meditation → Observing Thoughts</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">📿</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Mantra (Om, Mandukya) → Counting Backwards</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🎧</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Guided Meditation</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🎵</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Music (Instrumental)</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🪑</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Get Up — Don't Roll in Bed</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">💧</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Splash Water on Face</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🧊</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Use Ice</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🛁</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Warm Bath</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🚶</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Start Walking</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🌳</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Nature — Birds, Trees, Clouds, Moon, Stars, Horizon</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">☀️</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Sunlight</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🛕</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Visit a Temple</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🧖</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Face Scrub → Face Mask</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">💇</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Comb Hair</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🧹</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Clean Room → Washroom</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">📦</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Organize Stuff</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🍽️</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Wash Dishes</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">👕</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Laundry → Fold Clothes</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">👔</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Iron Clothes</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">👶</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Care for Baby — Feed / Bath / Diaper</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">⚽</span
+									><span class="text-[12px] font-bold leading-tight"
+										>cricket → Badminton</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🍶</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Bottle Flip</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">⚽</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Ball Catches → Ball throw in box to Spoon hockey</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🎮</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Mobile Games</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🎶</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Music (Favorites)</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">😂</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Watch Comedy</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">📞</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Call / Text Someone</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🧩</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Rubik's Cube (Known Formulas)</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🤹</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Juggling</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🖐️</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Mehandi</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">💅</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Nail Polish to Nail art</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">💆</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Massage</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🧘‍♀️</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Stretch → Yoga</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🤸</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Small Moves — Hands, Shoulders, Feet</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🍚</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Write on a Rice Grain</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">📖</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Read an Easy Book</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🪔</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Spirituality — Flowers, Cotton, Vathulu</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🔪</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Cut Vegetables / Fruits</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">📚</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Read Stories</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🔥</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Heat Massage</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">☕</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Cup of Coffee / Tea</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🎬</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Watch a Movie</span
+									>
+								</div>
+								<div
+									class="tool-card col-span-2 flex items-center gap-2 px-3 py-2.5"
+								>
+									<span class="text-lg leading-none">🧑‍🤝‍🧑</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Being with an Understanding Person — Just Sitting &amp;
+										Talking</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🛌</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Slept on Lap</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">👆</span
+									><span class="text-[12px] font-bold leading-tight"
+										>A Tap on the Shoulder</span
+									>
+								</div>
+								<div
+									class="tool-card col-span-2 flex items-center gap-2 px-3 py-2.5"
+								>
+									<span class="text-lg leading-none">🤗</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Hold Hand / Hug / Kiss — Any Skin-to-Skin Contact</span
+									>
+								</div>
+								<div
+									class="tool-card col-span-2 flex items-center gap-2 px-3 py-2.5"
+								>
+									<span class="text-lg leading-none">🚗</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Change Environment — Drive or Walk Somewhere</span
+									>
+								</div>
+								<div
+									class="tool-card col-span-2 flex items-center gap-2 px-3 py-2.5"
+								>
+									<span class="text-lg leading-none">🔢</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Count Objects by Category (every item of one colour, every
+										right angle…)</span
+									>
+								</div>
+								<div
+									class="tool-card col-span-2 flex items-center gap-2 px-3 py-2.5"
+								>
+									<span class="text-lg leading-none">🏋️</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Any Repeatedly Practiced Task (needs PFC at first → later
+										becomes limbic)</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🧘</span
+									><span class="text-[12px] font-bold leading-tight"
+										>With Practice, Metacognition Works Too</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🧩</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Sudoku</span
+									>
+								</div>
+								<div
+									class="tool-card col-span-2 flex items-center gap-2 px-3 py-2.5"
+								>
+									<span class="text-lg leading-none">🎨</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Colouring / Simple Sketching — Loose, Easy Drawing</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🦉</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Duolingo</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🖼️</span
+									><span class="text-[12px] font-bold leading-tight"
+										>See good pictures in gallery
+										<span class="block text-[10px] font-bold opacity-75"
+											>(if negative thoughts increase — skip)</span
+										></span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🛍️</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Being in a Shop</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">🎶</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Play Flute / Whistle / Bird Sounds</span
+									>
+								</div>
+								<!-- Sensory Anchoring — full width with breakdown -->
+								<div
+									class="tool-card col-span-2 sm:col-span-3 flex flex-col gap-1.5 px-3 py-3"
+								>
+									<div class="flex items-center gap-2">
+										<span class="text-lg leading-none">🖐️</span>
+										<span class="text-[12px] font-black leading-tight"
+											>Sensory Anchoring — 5-4-3-2-1 (all senses
+											simultaneously)</span
+										>
+									</div>
+									<div
+										class="grid grid-cols-2 gap-1 text-[11px] font-bold leading-tight sm:grid-cols-5"
+									>
+										<span><span class="font-black">5</span> 👁️ see</span>
+										<span><span class="font-black">4</span> 👂 hear</span>
+										<span
+											><span class="font-black">3</span> ✋ feel (feet, fabric,
+											temp)</span
+										>
+										<span><span class="font-black">2</span> 👃 smell</span>
+										<span><span class="font-black">1</span> 👅 taste</span>
+									</div>
+								</div>
+								<div
+									class="tool-card col-span-2 flex items-center gap-2 px-3 py-2.5"
+								>
+									<span class="text-lg leading-none">🪴</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Watering Plants / Gardening</span
+									>
+								</div>
+								<div class="tool-card flex items-center gap-2 px-3 py-2.5">
+									<span class="text-lg leading-none">👃</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Smell Something Strongly (e.g. Camphor)</span
+									>
+								</div>
+								<div
+									class="tool-card col-span-2 flex items-center gap-2 px-3 py-2.5"
+								>
+									<span class="text-lg leading-none">🤖</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Tell your state of mind to an LLM and ask —
+										<span class="font-black">"What can I do now?"</span></span
+									>
+								</div>
+								<div
+									class="tool-card col-span-2 sm:col-span-3 flex items-center gap-2 px-3 py-3"
+								>
+									<span class="text-lg leading-none">🫂</span
+									><span class="text-[12px] font-bold leading-tight"
+										>It's okay — it will settle, it takes some time. Trust the
+										brain will come back with full energy 💪</span
+									>
+								</div>
+							</div>
+						</div>
+						<!-- TAB 3 — DON'T DO THIS -->
+						<div data-pfc-panel="dont" class="mt-5 hidden">
+							<p
+								class="text-center text-[11px] font-extrabold uppercase tracking-[0.22em] text-rose-500"
+							>
+								Things to avoid right now
+							</p>
+
+							<div class="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>0</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Don't take any decision</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>1</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Comparison</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>2</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Scrolling social media</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>3</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Thinking too much</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>4</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Thinking the same loop</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>5</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Argument</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>6</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Journaling the loop way</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>7</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Texting → deleting → doing it again</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>8</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Repeating the same stuff over and over while talking</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>9</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Watching or reading news</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>10</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Past digging</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>11</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Multiplying the past event</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>12</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Focusing too much on what's not in your control</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>13</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Blaming others or the system</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>14</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Self-criticizing or blaming yourself</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>15</span
+									><span class="text-[12px] font-bold leading-tight"
+										>Have any difficult conversation — even if it feels
+										urgent</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>16</span
+									><span class="text-[12px] font-bold leading-tight"
+										>High intensity exercise (moderate is fine — intense can
+										re-spike cortisol)</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/70 text-[10px] font-black"
+										>17</span
+									><span class="min-w-0 flex-1 text-left text-[14px] font-bold leading-snug"
+										>Eat heavy food</span
+									>
+								</div>
+								<div class="dont-card flex items-center gap-2 px-3 py-2.5">
+									<span
+										class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/70 text-[14px] font-black p-4"
+										>18</span
+									><span class="min-w-0 flex-1 text-left text-[14px] font-bold leading-snug"
+										>Contact anyone you have tension with</span
+									>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- /#pfcTools -->
+				</div>
+				<!-- /scroll -->
+			</div>
+		</div>
+
+		<script>
+			/* ================= THEME ================= */
+			const root = document.documentElement;
+			const themeBtn = document.getElementById("themeBtn");
+			try {
+				const saved = localStorage.getItem("wpm-theme");
+				if (saved === "light") root.classList.remove("dark");
+				if (saved === "dark") root.classList.add("dark");
+			} catch (e) {}
+			themeBtn.addEventListener("click", () => {
+				root.classList.toggle("dark");
+				try {
+					localStorage.setItem(
+						"wpm-theme",
+						root.classList.contains("dark") ? "dark" : "light",
+					);
+				} catch (e) {}
+			});
+
+			/* ================= MODAL ================= */
+			const overlay = document.getElementById("overlay");
+			const backdrop = document.getElementById("backdrop");
+			const goldCard = document.getElementById("goldCard");
+			const nowBtn = document.getElementById("nowBtn");
+			const nowMsg = document.getElementById("nowMsg");
+			const closeBtn = document.getElementById("closeBtn");
+			let lastFocused = null;
+
+			function openModal() {
+				lastFocused = document.activeElement;
+				overlay.classList.remove("hidden");
+				overlay.classList.add("flex");
+				document.body.classList.add("overflow-hidden");
+				requestAnimationFrame(() => {
+					backdrop.classList.remove("opacity-0");
+					goldCard.classList.remove("opacity-0", "scale-90", "translate-y-4");
+				});
+				setTimeout(() => nowBtn.focus({ preventScroll: true }), 320);
+			}
+
+			function closeModal() {
+				backdrop.classList.add("opacity-0");
+				goldCard.classList.add("opacity-0", "scale-90", "translate-y-4");
+				document.body.classList.remove("overflow-hidden");
+				window.setTimeout(() => {
+					overlay.classList.add("hidden");
+					overlay.classList.remove("flex");
+					nowMsg.classList.add("opacity-0", "translate-y-2");
+					nowBtn.classList.remove("now-active");
+				}, 300);
+				if (lastFocused) lastFocused.focus({ preventScroll: true });
+			}
+
+			document
+				.querySelectorAll("[data-card]")
+				.forEach((c) => c.addEventListener("click", openModal));
+			closeBtn.addEventListener("click", closeModal);
+			backdrop.addEventListener("click", closeModal);
+			document.addEventListener("keydown", (e) => {
+				if (e.key === "Escape" && !overlay.classList.contains("hidden"))
+					closeModal();
+			});
+
+			/* ==================================================
+   SPARKLES — smiles, rainbows, hearts & magic
+   ================================================== */
+			const SYMBOL_GLYPHS = [
+				"✨",
+				"⭐",
+				"💫",
+				"🌟",
+				"✦",
+				"✧",
+				"★",
+				"♦",
+				"◆",
+				"❋",
+				"✺",
+				"✹",
+				"💥",
+			];
+			const EMOJI_GLYPHS = [
+				"😀",
+				"😃",
+				"😄",
+				"😁",
+				"😊",
+				"😇",
+				"🙂",
+				"😉",
+				"😍",
+				"🥰",
+				"🤩",
+				"😎",
+				"🥳",
+				"🤗",
+				"😌",
+				"🫶",
+				"💖",
+				"💜",
+				"💛",
+				"💚",
+				"💙",
+				"🧡",
+				"❤️",
+				"💕",
+				"💞",
+				"💗",
+				"💓",
+				"🌈",
+				"🌸",
+				"🌼",
+				"🌻",
+				"🌷",
+				"🍀",
+				"🦋",
+				"🦄",
+				"🌺",
+				"🌠",
+				"🎉",
+				"🎊",
+				"🎈",
+				"🎁",
+				"🍭",
+				"🍬",
+				"🧁",
+				"❇️",
+				"✳️",
+				"🌀",
+			];
+			const SPARK_COLORS = [
+				"#FFD93D",
+				"#FF6B9D",
+				"#C77DFF",
+				"#7BDFF2",
+				"#6BCB77",
+				"#FF9F1C",
+				"#FF3CAC",
+				"#4D96FF",
+				"#B983FF",
+				"#00E5C7",
+				"#FFD23F",
+				"#FF7B54",
+				"#A0E7E5",
+				"#FBE7C6",
+				"#FFAEBC",
+			];
+			const pick = (a) => a[(Math.random() * a.length) | 0];
+
+			function burst(x, y, count = 24) {
+				for (let i = 0; i < count; i++) {
+					const el = document.createElement("span");
+					el.className = "sparkle";
+					const useEmoji = Math.random() < 0.6;
+					const color = pick(SPARK_COLORS);
+
+					if (useEmoji) {
+						el.textContent = pick(EMOJI_GLYPHS);
+						el.style.filter = `drop-shadow(0 0 6px ${color}) drop-shadow(0 0 12px ${color})`;
+					} else {
+						el.textContent = pick(SYMBOL_GLYPHS);
+						el.style.color = color;
+						el.style.filter = `drop-shadow(0 0 8px ${color}) drop-shadow(0 0 16px ${color})`;
+					}
+
+					el.style.left = x + "px";
+					el.style.top = y + "px";
+					el.style.fontSize = 14 + Math.random() * 24 + "px";
+					document.body.appendChild(el);
+
+					const angle = Math.random() * Math.PI * 2;
+					const dist = 60 + Math.random() * 180;
+					const dx = Math.cos(angle) * dist;
+					const dy = Math.sin(angle) * dist;
+					const dur = 700 + Math.random() * 700;
+					const spin =
+						(Math.random() > 0.5 ? 1 : -1) * (180 + Math.random() * 360);
+
+					el.animate(
+						[
+							{
+								transform: "translate(-50%,-50%) scale(0) rotate(0deg)",
+								opacity: 0,
+							},
+							{
+								transform: `translate(calc(-50% + ${dx * 0.45}px), calc(-50% + ${dy * 0.45}px)) scale(1.4) rotate(${spin * 0.4}deg)`,
+								opacity: 1,
+								offset: 0.35,
+							},
+							{
+								transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) scale(0) rotate(${spin}deg)`,
+								opacity: 0,
+							},
+						],
+						{ duration: dur, easing: "cubic-bezier(.15,.75,.3,1)" },
+					).onfinish = () => el.remove();
+				}
+			}
+
+			/* ================= THE "NOW" MOMENT ================= */
+			nowBtn.addEventListener("click", (e) => {
+				e.stopPropagation();
+				nowBtn.classList.add("now-active");
+				nowMsg.classList.remove("opacity-0", "translate-y-2");
+
+				const r = nowBtn.getBoundingClientRect();
+				const cx = r.left + r.width / 2;
+				const cy = r.top + r.height / 2;
+
+				burst(cx, cy, 32);
+				let n = 0;
+				const iv = setInterval(() => {
+					burst(cx, cy, 14);
+					if (++n > 3) clearInterval(iv);
+				}, 220);
+
+				if (navigator.vibrate) navigator.vibrate(30);
+			});
+			/* ================= PFC OFFLINE MODAL ================= */
+			const pfcOverlay = document.getElementById("pfcOverlay");
+			const pfcBackdrop = document.getElementById("pfcBackdrop");
+			const pfcCard = document.getElementById("pfcCard");
+			const pfcBtn = document.getElementById("pfcBtn");
+			const pfcClose = document.getElementById("pfcClose");
+			const pfcRevealBtn = document.getElementById("pfcRevealBtn");
+			const pfcTools = document.getElementById("pfcTools");
+			let pfcLastFocused = null;
+
+			function openPFC() {
+				pfcLastFocused = document.activeElement;
+				pfcOverlay.classList.remove("hidden");
+				pfcOverlay.classList.add("flex");
+				document.body.classList.add("overflow-hidden");
+				requestAnimationFrame(() => {
+					pfcBackdrop.classList.remove("opacity-0");
+					pfcCard.classList.remove("opacity-0", "translate-y-4", "scale-95");
+				});
+				setTimeout(() => pfcRevealBtn.focus({ preventScroll: true }), 320);
+			}
+
+			function closePFC() {
+				pfcBackdrop.classList.add("opacity-0");
+				pfcCard.classList.add("opacity-0", "translate-y-4", "scale-95");
+				document.body.classList.remove("overflow-hidden");
+				window.setTimeout(() => {
+					pfcOverlay.classList.add("hidden");
+					pfcOverlay.classList.remove("flex");
+					/* reset state for next open */
+					pfcTools.classList.add("hidden");
+					pfcRevealBtn.classList.remove("hidden");
+					/* reset active tab to first */
+					document
+						.querySelectorAll("[data-pfc-tab]")
+						.forEach((b, i) => b.classList.toggle("active", i === 0));
+					document
+						.querySelectorAll("[data-pfc-panel]")
+						.forEach((p, i) => p.classList.toggle("hidden", i !== 0));
+				}, 300);
+				if (pfcLastFocused) pfcLastFocused.focus({ preventScroll: true });
+			}
+
+			pfcBtn.addEventListener("click", openPFC);
+			pfcClose.addEventListener("click", closePFC);
+			pfcBackdrop.addEventListener("click", closePFC);
+			document.addEventListener("keydown", (e) => {
+				if (e.key === "Escape" && !pfcOverlay.classList.contains("hidden"))
+					closePFC();
+			});
+
+			/* "What to do Now?" — reveal tabs */
+			pfcRevealBtn.addEventListener("click", () => {
+				pfcTools.classList.remove("hidden");
+				pfcRevealBtn.classList.add("hidden");
+
+				/* optional: reuse the rainbow sparkle burst if present */
+				if (typeof burst === "function") {
+					const r = pfcRevealBtn.getBoundingClientRect();
+					burst(r.left + r.width / 2, r.top + r.height / 2, 20);
+				}
+
+				pfcTools.scrollIntoView({ behavior: "smooth", block: "start" });
+			});
+
+			/* tab switching */
+			document.querySelectorAll("[data-pfc-tab]").forEach((btn) => {
+				btn.addEventListener("click", () => {
+					const target = btn.dataset.pfcTab;
+					document
+						.querySelectorAll("[data-pfc-tab]")
+						.forEach((b) =>
+							b.classList.toggle("active", b.dataset.pfcTab === target),
+						);
+					document
+						.querySelectorAll("[data-pfc-panel]")
+						.forEach((p) =>
+							p.classList.toggle("hidden", p.dataset.pfcPanel !== target),
+						);
+				});
+			});
+<!-- Register the Service Worker for offline caching -->
+			 if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker
+        .register('/sw.js')
+        .then((registration) => {
+          console.log('Service Worker registered with scope:', registration.scope);
+        })
+        .catch((error) => {
+          console.error('Service Worker registration failed:', error);
+        });
+    });
+  }
+		</script>
+		
+
+	</body>
+</html>
