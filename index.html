@@ -1091,6 +1091,49 @@
 .bb-section--ka-b .bb-section-num { background: #7c3aed; }
 .bb-section--ka-b .bb-section-title { color: #5b21b6; }
 .bb-section--ka-b .bb-section-line { background: #c4b5fd; }
+
+/* ============================================================
+   OVERLAY · Center section headings + card rows
+   ============================================================ */
+
+/* 1 · Center the section heading (num + title) */
+.bb-section {
+    justify-content: center;
+}
+
+/* Hide the trailing decorative line — no longer needed once centered */
+.bb-section-line {
+    display: none;
+}
+
+/* 2 · Center partial rows of cards */
+.pfc-scroll .grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+/* Responsive card widths (match the original grid breakpoints) */
+.pfc-scroll .grid > .flash-flip {
+    flex: 1 1 100%;
+}
+@media (min-width: 640px) {
+    .pfc-scroll .grid > .flash-flip {
+        flex: 0 0 calc(50% - 0.375rem);
+    }
+}
+@media (min-width: 1024px) {
+    .pfc-scroll .grid > .flash-flip {
+        flex: 0 0 calc(33.333% - 0.5rem);
+    }
+}
+@media (min-width: 1280px) {
+    .pfc-scroll .grid > .flash-flip {
+        flex: 0 0 calc(25% - 0.5625rem);
+    }
+}
+
 		</style>
 	</head>
 
@@ -1217,13 +1260,13 @@ Feeling like not up to level of brain functioning?
       class="card card-1 group relative flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]">
 
       <span class="absolute right-3 top-3 rounded-lg border-b-2 border-white/50 bg-white/25 px-2 py-1 text-[9px] font-extrabold uppercase tracking-[0.16em] text-white">
-          8 inside
+          9 inside
       </span>
 
       <span class="text-4xl leading-none">🐵</span>
 
       <span class="block text-2xl font-black leading-snug text-white drop-shadow-sm sm:text-3xl">
-          Not My Monkey
+          Not My Monkey Not My Circus
       </span>
 
       <span class="block text-[11px] font-bold leading-snug text-white/90">
@@ -1243,7 +1286,7 @@ Feeling like not up to level of brain functioning?
       class="card card-14 group relative flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]">
 
       <span class="absolute right-3 top-3 rounded-lg border-b-2 border-white/50 bg-white/25 px-2 py-1 text-[9px] font-extrabold uppercase tracking-[0.16em] text-white">
-          8 inside
+          9 inside
       </span>
 
       <span class="text-4xl leading-none">🔺</span>
@@ -1269,7 +1312,7 @@ Feeling like not up to level of brain functioning?
       class="card card-2 group relative flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]">
 
       <span class="absolute right-3 top-3 rounded-lg border-b-2 border-white/50 bg-white/25 px-2 py-1 text-[9px] font-extrabold uppercase tracking-[0.16em] text-white">
-          9 inside
+          10 inside
       </span>
 
       <span class="text-4xl leading-none">🌱</span>
@@ -1321,7 +1364,7 @@ Feeling like not up to level of brain functioning?
       class="card card-22 group relative flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]">
 
       <span class="absolute right-3 top-3 rounded-lg border-b-2 border-white/50 bg-white/25 px-2 py-1 text-[9px] font-extrabold uppercase tracking-[0.16em] text-white">
-          37 inside
+          38 inside
       </span>
 
       <span class="text-4xl leading-none">🧠</span>
@@ -1340,7 +1383,7 @@ Feeling like not up to level of brain functioning?
   </button>
 
   <!-- ============================================================
-       ROOM 6 · Karmanye  ·  ⏳ overlay pending
+       ROOM 6 · Karmanye  ·  
        ============================================================ -->
   <button type="button" id="karmanyeTrigger"
       aria-expanded="false" aria-controls="karmanyeOverlay"
@@ -1348,7 +1391,7 @@ Feeling like not up to level of brain functioning?
       class="card card-7 group relative flex min-h-[230px] w-full flex-col items-center justify-center gap-2 rounded-[28px] border-4 border-white border-b-[8px] border-b-white/80 px-5 py-8 text-center shadow-xl transition-all duration-200 hover:-translate-y-1.5 hover:scale-[1.02] active:translate-y-[4px] active:scale-100 active:border-b-4 sm:w-[calc(50%-8px)] lg:w-[calc(33.333%-11px)] xl:w-[calc(25%-12px)]">
 
       <span class="absolute right-3 top-3 rounded-lg border-b-2 border-white/50 bg-white/25 px-2 py-1 text-[9px] font-extrabold uppercase tracking-[0.16em] text-white">
-          15 inside
+          16 inside
       </span>
 
       <span class="text-4xl leading-none">🕉️</span>
@@ -3195,6 +3238,25 @@ Feeling like not up to level of brain functioning?
                     </span>
                   </span>
                 </button>
+                <!-- BB·E4 · Buy Gear Over Stuff -->
+<button type="button" aria-expanded="false" class="flash-flip card card-33 w-full min-h-[270px] rounded-[28px]">
+  <span class="flip-inner">
+    <span class="flip-face flip-front">
+      <span class="text-3xl leading-none">🎒</span>
+      <span class="mt-1 block text-lg font-black leading-snug drop-shadow-sm sm:text-xl">Buy Gear Over Stuff</span>
+      <span class="mt-2 text-[10px] font-extrabold uppercase tracking-[0.2em] text-white/85">Tap to flip ⟳</span>
+    </span>
+    <span class="flip-face flip-back">
+      <span class="block text-[12px] font-bold leading-snug text-white/95">
+        <span class="font-black">Gear</span> = tools you use. It returns energy — the shoes you run in, the knife you cook with, the chair you write from. Every use pays the cost back.
+        <br><span class="font-black">Stuff</span> = things you store. It drains energy quietly — needs cleaning, moving, deciding, maintaining, eventually discarding. It never earns back a minute.
+        <br>Before buying, ask one question: <span class="font-black">"Will I use this every week?"</span> If yes → gear. If it's "someday" → stuff. Gear multiplies your body budget. Stuff quietly subtracts from it, one shelf at a time.
+        <br><span class="font-black">Need vs want is the whole game.</span>
+      </span>
+      <span class="mt-2 shrink-0 text-[9px] font-extrabold uppercase tracking-[0.2em] text-white/80">⟲ Tap to flip back</span>
+    </span>
+  </span>
+</button>
 				<!-- BB·E4 · Noise & Sound -->
 				<button type="button" aria-expanded="false" class="flash-flip card card-3 w-full min-h-[270px] rounded-[28px]">
   <span class="flip-inner">
@@ -3715,7 +3777,7 @@ Feeling like not up to level of brain functioning?
                 <span class="text-4xl leading-none sm:text-5xl">🐵</span>
                 <div class="min-w-0">
                     <h2 id="notMyMonkeyTitle" class="text-xl font-black leading-tight drop-shadow-sm sm:text-2xl">
-                        Not My Monkey
+                        Not My Monkey Not My Circus
                     </h2>
                     <p class="text-[11px] font-bold text-white/90 sm:text-sm">
                         Boundaries · Control · Letting go
@@ -3898,6 +3960,23 @@ Feeling like not up to level of brain functioning?
                     </span>
                   </span>
                 </button>
+                <!-- NM·C3 · Different People, Different Strengths -->
+<button type="button" aria-expanded="false" class="flash-flip card card-8 w-full min-h-[270px] rounded-[28px]">
+  <span class="flip-inner">
+    <span class="flip-face flip-front">
+      <span class="text-3xl leading-none">🌱</span>
+      <span class="mt-1 block text-lg font-black leading-snug drop-shadow-sm sm:text-xl">Different People, Different Strengths</span>
+      <span class="mt-2 text-[10px] font-extrabold uppercase tracking-[0.2em] text-white/85">Tap to flip ⟳</span>
+    </span>
+    <span class="flip-face flip-back">
+      <span class="block text-[12px] font-bold leading-snug text-white/95">
+        <span class="font-black">Don't expect everyone to do things your way or at your level.</span> Everyone carries a different set of skills, different experience, different strengths. The colleague who is slow at reports might be brilliant in a crisis. The friend who overthinks might see what you missed.
+        <br>Your way isn't the only way — it's just <span class="font-black">one way</span>. Stop measuring others against your ruler. <span class="font-black">Appreciate what they bring in their own way.</span> The team, the family, the world — none of it works if everyone tries to be you. The differences are the strength, not the noise.
+      </span>
+      <span class="mt-2 shrink-0 text-[9px] font-extrabold uppercase tracking-[0.2em] text-white/80">⟲ Tap to flip back</span>
+    </span>
+  </span>
+</button>
             </div>
 
             <p class="mt-5 text-center text-[10px] font-extrabold uppercase tracking-[0.25em] text-orange-600">
@@ -4009,6 +4088,24 @@ Feeling like not up to level of brain functioning?
                     </span>
                   </span>
                 </button>
+                <!-- AT·A4 · What Will This Actually Achieve? -->
+<button type="button" aria-expanded="false" class="flash-flip card card-1 w-full min-h-[270px] rounded-[28px]">
+  <span class="flip-inner">
+    <span class="flip-face flip-front">
+      <span class="text-3xl leading-none">❓</span>
+      <span class="mt-1 block text-lg font-black leading-snug drop-shadow-sm sm:text-xl">What Will This Actually Achieve?</span>
+      <span class="mt-2 text-[10px] font-extrabold uppercase tracking-[0.2em] text-white/85">Tap to flip ⟳</span>
+    </span>
+    <span class="flip-face flip-back">
+      <span class="block text-[12px] font-bold leading-snug text-white/95">
+        Before you react, send that message, argue, spend, shout — ask one question:
+        <br><span class="font-black">"What will I actually achieve by doing this?"</span>
+        <br>Not what will I feel in the moment — what will <em>actually</em> be different after? Most impulsive actions fail this test within seconds. The pause isn't passive; the pause is <span class="font-black">a question running in the background</span>. Ask it, answer honestly, and half your regrets simply never get born.
+      </span>
+      <span class="mt-2 shrink-0 text-[9px] font-extrabold uppercase tracking-[0.2em] text-white/80">⟲ Tap to flip back</span>
+    </span>
+  </span>
+</button>
             </div>
 
             <!-- ============ B · Shift the Lens ============ -->
@@ -4295,6 +4392,23 @@ Feeling like not up to level of brain functioning?
                     </span>
                   </span>
                 </button>
+                <!-- GE·B4 · Action Speaks Louder Than Words -->
+<button type="button" aria-expanded="false" class="flash-flip card card-20 w-full min-h-[270px] rounded-[28px]">
+  <span class="flip-inner">
+    <span class="flip-face flip-front">
+      <span class="text-3xl leading-none">🚀</span>
+      <span class="mt-1 block text-lg font-black leading-snug drop-shadow-sm sm:text-xl">Action Speaks Louder Than Words</span>
+      <span class="mt-2 text-[10px] font-extrabold uppercase tracking-[0.2em] text-white/85">Tap to flip ⟳</span>
+    </span>
+    <span class="flip-face flip-back">
+      <span class="block text-[12px] font-bold leading-snug text-white/95">
+        You can explain, plan, intend, promise, articulate, analyse. None of it counts until the first <span class="font-black">physical action</span> happens. The body doesn't care about your intentions; the world doesn't either. <span class="font-black">Only the doing counts.</span>
+        <br>The talk about the work is not the work. The plan for the work is not the work. The feeling of readiness is not the work. <span class="font-black">The work is the work.</span> And the moment you start, all the talking stops. Action is the shortest distance between who you are and who you're becoming.
+      </span>
+      <span class="mt-2 shrink-0 text-[9px] font-extrabold uppercase tracking-[0.2em] text-white/80">⟲ Tap to flip back</span>
+    </span>
+  </span>
+</button>
             </div>
 
             <!-- ============ C · When You Slip ============ -->
@@ -4529,6 +4643,24 @@ Feeling like not up to level of brain functioning?
                     </span>
                   </span>
                 </button>
+                <!-- KA·A8 · Choice of Reality vs. Choice of Response -->
+<button type="button" aria-expanded="false" class="flash-flip card card-24 w-full min-h-[270px] rounded-[28px]">
+  <span class="flip-inner">
+    <span class="flip-face flip-front">
+      <span class="text-3xl leading-none">🎯</span>
+      <span class="mt-1 block text-lg font-black leading-snug drop-shadow-sm sm:text-xl">Choice of Reality vs. Choice of Response</span>
+      <span class="mt-2 text-[10px] font-extrabold uppercase tracking-[0.2em] text-white/85">Tap to flip ⟳</span>
+    </span>
+    <span class="flip-face flip-back">
+      <span class="block text-[12px] font-bold leading-snug text-white/95">
+        <span class="font-black">"You don't have a choice of reality; you have a choice of what you do about it."</span>
+        <br>You can't choose the storm, the boss, the diagnosis, the country you were born in, the family you inherited. But you always choose the <span class="font-black">response</span> — and the response is what builds your life.
+        <br><span class="font-black">The first is fate. The second is agency.</span> Spend your energy where the lever actually is. Reality is weather. Response is the house you build.
+      </span>
+      <span class="mt-2 shrink-0 text-[9px] font-extrabold uppercase tracking-[0.2em] text-white/80">⟲ Tap to flip back</span>
+    </span>
+  </span>
+</button>
             </div>
 
             <!-- ============ B · Keep Going ============ -->
